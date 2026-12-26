@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.newspaperanalyzer.newspaperanalyzer.HelloController"
+
+            prefWidth="1000"
+            prefHeight="650"
+            style="-fx-background-color: #f4f7fb;">
+
+    <top>
+        <VBox spacing="8"
+              style="-fx-background-color: #183153;">
+
+            <padding>
+                <Insets top="28" right="35" bottom="28" left="35"/>
+            </padding>
+
+            <Label text="NEWSPAPER ANALYZER"
+                   style="-fx-font-size: 28px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: white;"/>
+
+            <Label text="Intelligent Newspaper Article Extraction and Analysis System"
+                   style="-fx-font-size: 15px;
+                          -fx-text-fill: #d6e4f0;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="25" alignment="TOP_CENTER">
+
+            <padding>
+                <Insets top="45" right="35" bottom="30" left="35"/>
+            </padding>
+
+            <Label text="Welcome to Newspaper Analyzer"
+                   style="-fx-font-size: 25px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #183153;"/>
+
+            <Label text="Extract, organize and analyze newspaper articles"
+                   style="-fx-font-size: 15px;
+                          -fx-text-fill: #607080;"/>
+
+            <Button text="Upload Newspaper"
+                    onAction="#handleUpload"
+                    prefWidth="220"
+                    prefHeight="45"
+                    style="-fx-background-color: #2563eb;
+               -fx-text-fill: white;
+               -fx-font-size: 16px;
+               -fx-font-weight: bold;
+               -fx-background-radius: 8;
+               -fx-cursor: hand;"/>
+
+            <HBox spacing="20" alignment="CENTER">
+
+                <VBox spacing="15"
+                      alignment="CENTER"
+                      prefWidth="260"
+                      prefHeight="160"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 12;
+                             -fx-border-color: #dce5ee;
+                             -fx-border-radius: 12;">
+
+                    <Label text="DOCUMENT UPLOAD"
+                           style="-fx-font-size: 17px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="PDF and Image Files"
+                           style="-fx-text-fill: #607080;"/>
+                </VBox>
+
+                <VBox spacing="15"
+                      alignment="CENTER"
+                      prefWidth="260"
+                      prefHeight="160"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 12;
+                             -fx-border-color: #dce5ee;
+                             -fx-border-radius: 12;">
+
+                    <Label text="ARTICLE EXTRACTION"
+                           style="-fx-font-size: 17px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="OCR and Layout Analysis"
+                           style="-fx-text-fill: #607080;"/>
+                </VBox>
+
+            </HBox>
+
+            <HBox spacing="20" alignment="CENTER">
+
+                <VBox spacing="15"
+                      alignment="CENTER"
+                      prefWidth="260"
+                      prefHeight="160"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 12;
+                             -fx-border-color: #dce5ee;
+                             -fx-border-radius: 12;">
+
+                    <Label text="DOMAIN ANALYSIS"
+                           style="-fx-font-size: 17px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="Find Relevant Articles"
+                           style="-fx-text-fill: #607080;"/>
+                </VBox>
+
+                <VBox spacing="15"
+                      alignment="CENTER"
+                      prefWidth="260"
+                      prefHeight="160"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 12;
+                             -fx-border-color: #dce5ee;
+                             -fx-border-radius: 12;">
+
+                    <Label text="EXPORT RESULTS"
+                           style="-fx-font-size: 17px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="Save Extracted Articles"
+                           style="-fx-text-fill: #607080;"/>
+                </VBox>
+
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER"
+              style="-fx-background-color: #e8eef5;">
+
+            <padding>
+                <Insets top="14" bottom="14"/>
+            </padding>
+
+            <Label text="Newspaper Analyzer | Document Analysis System"
+                   style="-fx-text-fill: #607080;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
